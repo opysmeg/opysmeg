@@ -4,7 +4,7 @@
 - 🌱 I’m currently expanding my knowledge on the classification data models<br/>
 - 👯 I’m looking to collaborate on the fun ML projects<br/>
 - 🤔 I’m pursuing career in Software Development<br/>
-- 📫 How to reach me: email: alpismennaya@gmail.com<br/>
+- 📫 How to reach me: email: adpismennaya@gmail.com<br/>
 - 😄 Pronouns: she/hers<br/>
 - 🏐 Fun fact: I love volleyball<br/>
 
